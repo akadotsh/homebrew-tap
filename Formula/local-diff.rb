@@ -1,8 +1,8 @@
 class LocalDiff < Formula
   desc "Graphical Git diff reviewer for any shell or coding agent"
   homepage "https://github.com/akadotsh/local-diff"
-  url "https://github.com/akadotsh/local-diff/releases/download/v0.1.7/local-diff-darwin-arm64.tar.gz"
-  sha256 "a271a6e333ca06d98622175429570876864e8d4d6c0cefb69db9ab023584b8a0"
+  url "https://github.com/akadotsh/local-diff/releases/download/v0.1.9/local-diff-darwin-arm64.tar.gz"
+  sha256 "8a1616a6f35b187d04f37bc10413bafe3ee92ec610d1f54f114c39c45c318e61"
   license "MIT"
 
   depends_on arch: :arm64
