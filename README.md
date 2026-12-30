@@ -17,6 +17,12 @@ brew tap akadotsh/tap
 brew install <formula>
 ```
 
+### Voxital
+
+```sh
+brew install akadotsh/tap/voxital
+```
+
 ### Local Diff
 
 ```sh
@@ -46,6 +52,7 @@ brew untap akadotsh/tap
 | Formula | Description | Platform |
 | --- | --- | --- |
 | `local-diff` | Graphical Git diff reviewer for any shell or coding agent | macOS 14+ (Apple Silicon) |
+| `voxital` | Local push-to-talk dictation from your terminal | macOS (Apple Silicon) |
 
 ## Adding a Formula
 
